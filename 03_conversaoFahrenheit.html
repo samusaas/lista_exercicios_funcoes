@@ -1,16 +1,19 @@
 <script>
     /*
     PROBLEMA: CONVERSÃO PARA FAHRENHEIT
-    Desenvolva um programa em JavaScript que contenha uma função para a conversão de uma temperatura em graus Celsius para Fahrenheit. A fórmula de conversão é a seguinte:
+    Desenvolva um programa em JavaScript que contenha uma função para a conversão de uma temperatura em graus Celsius para Fahrenheit.
+    A fórmula de conversão é a seguinte:
     F = (9 * C + 160) / 5
     */
 
     //ENTRADA
-
-
+    let temp = Number(prompt(`Informe uma temperatura em celcius`));
+    let fahrenheit;
     //PROCESSAMENTO
-
-
+    function conversao(f){
+        return fahrenheit = (9 * f + 160) / 5;
+    }
+    let resposta = conversao(temp);
     //SAÍDA
-
+    document.write(`Convertendo ${temp} celcius para fahrenheit é ${resposta}`);
 </script>
