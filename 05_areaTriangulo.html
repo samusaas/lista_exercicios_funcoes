@@ -6,11 +6,13 @@
     */
 
     //ENTRADA
-
-
+    let base = Number(prompt(`Informe a base do triangulo`));
+    let altura = Number(prompt(`Informe a altura do triângulo`));
     //PROCESSAMENTO
-
-
+    function triangulo(x, y){
+        return (x * y) / 2;
+    }
+    let area = triangulo(base, altura);
     //SAÍDA
-
+    document.write(`O triângulo de base ${base} e altura ${altura} tem a área ${area}`);
 </script>

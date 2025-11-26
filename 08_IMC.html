@@ -6,11 +6,13 @@
     */
 
     //ENTRADA
-
-
+    let peso = Number(prompt(`Informe seu peso`));
+    let altura = Number(prompt(`Informe sua altura`));
     //PROCESSAMENTO
-
-
+    function imc(x, y){
+        return x / (y ** 2);
+    }
+    let seuIMC = imc(peso, altura);
     //SAÍDA
-
+    document.write(`Seu IMC é ${seuIMC.toFixed(2)}`);
 </script>

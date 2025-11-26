@@ -6,12 +6,18 @@
     */
 
     //ENTRADA
-    let num = Number(prompt(`Informe um número`));
+    let num = Number(prompt(`Informe um número inteiro`));
     //PROCESSAMENTO
-    function aocubo(cubo){
-        return cubo = numero * numero * numero;
+    if(Number.isInteger(num) == true){
+
+        function aocubo(numero){
+            return numero * numero * numero;
+        }
+        let resposta = aocubo(num);
+        document.write(`O cubo de ${num} é ${resposta}`);
+    } else{
+        (alert(`Informe um número inteiro`));
     }
-   let resposta = aocubo(num);
     //SAÍDA
-    document.write(`O cubo de ${num} é ${resposta}`);
+
 </script>

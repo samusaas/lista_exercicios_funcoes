@@ -7,12 +7,17 @@
     P = 2 * π * r
     */
 
-    //ENTRADA
-
-
+    //ENTRADA   
+    let raio = Number(prompt(`Informe o raio do círculo`));
     //PROCESSAMENTO
-
-
+    function aCirculo(r){
+        return Math.PI * (r ** 2);
+    }
+    function pCirculo(r){
+        return 2 * Math.PI * r
+    }
+    let area = aCirculo(raio);
+    let perimetro = pCirculo(raio);
     //SAÍDA
-
+    document.write(`O círculo de raio ${raio} tem a área ${area.toFixed(2)} e o perímetro de ${perimetro.toFixed(2)}`);
 </script>

@@ -5,10 +5,23 @@
     */
 
     //ENTRADA
-
-
+    let num = Number(prompt(`Informe um número inteiro`));
     //PROCESSAMENTO
+    if (Number.isInteger(num)) {
+        function fatorial(n) {
+            let resultado = 1;
 
+            while (n > 1) {
+                resultado *= n;
+                n--;
+            }
+            return resultado;
+        }
+        let resposta = fatorial(num);
+        document.write(`O fatorial de ${num} é ${resposta}`);
+    } else {
+        (alert(`Informe um número inteiro`));
+    }
 
     //SAÍDA
 

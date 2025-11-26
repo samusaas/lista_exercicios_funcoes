@@ -7,11 +7,20 @@
     */
 
     //ENTRADA
-
-
+    let palavra = prompt(`Informe uma palavra`);
     //PROCESSAMENTO
+    function quantVogais(x) {
+        let vogais = "aeiouAEIOU";
+        let quantas = 0;
 
-
+        for (let i = 0; i < x.length; i++) {
+            if (vogais.includes(x[i])) {
+                quantas++;
+            }
+        }
+        return quantas;
+    }
+    let total = quantVogais(palavra);
     //SAÍDA
-
+    document.write(`A palavra ${palavra} tem ${total} vogais`);
 </script>
